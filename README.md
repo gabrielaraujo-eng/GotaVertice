@@ -1,4 +1,6 @@
 # GotaVértice
+![Banner do GotaVértice](public/assets/gotavertice-social.jpg)
+
 
 Aplicação web para acompanhar o consumo de água de uma residência, identificar aumentos fora do padrão e tomar decisões para reduzir desperdícios.
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/GotaVertice)
