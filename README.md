@@ -76,6 +76,39 @@ node --version
 
 Se o comando retornar uma versão menor que `v22`, atualize o Node antes de continuar.
 
+## Instalação para quem está começando
+
+### 1. Baixe o projeto
+
+Abra um terminal e execute:
+
+```bash
+git clone https://github.com/gabrielaraujo-eng/GotaVertice.git
+cd GotaVertice
+```
+
+Se você já recebeu a pasta do projeto, entre nela com `cd` e pule o primeiro comando.
+
+### 2. Instale a preparação do projeto
+
+O projeto não depende de bibliotecas externas para funcionar, mas este comando prepara o ambiente padrão do Node:
+
+```bash
+npm install
+```
+
+### 3. Inicie o servidor
+
+```bash
+npm run dev
+```
+
+Quando aparecer uma mensagem informando que o GotaVértice está disponível, abra no navegador:
+
+<http://localhost:4173>
+
+Mantenha o terminal aberto enquanto usa a aplicação. Para parar o servidor, pressione `Ctrl+C`.
+
 ## Primeiro acesso
 
 Ao abrir a aplicação, selecione **Criar minha conta**. Informe um e-mail válido e uma senha com pelo menos oito caracteres. O cadastro cria automaticamente uma residência inicial chamada “Minha residência”.
