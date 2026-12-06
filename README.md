@@ -3,6 +3,7 @@
 
 
 Aplicação web para acompanhar o consumo de água de uma residência, identificar aumentos fora do padrão e tomar decisões para reduzir desperdícios.
+
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/GotaVertice)
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/GotaVertice)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/GotaVertice)
