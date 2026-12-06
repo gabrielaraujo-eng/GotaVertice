@@ -10,7 +10,6 @@ O projeto possui uma versão web publicada com Firebase Hosting e uma versão lo
 
 > **Dados dos clientes:** não são salvos no GitHub. O frontend usa a configuração pública do Firebase Web, e as regras do Firestore restringem cada usuário ao próprio UID. O SQLite local serve apenas para a execução legada e os testes.
 
-
 ## Autoria
 
 Projeto mantido por **Gabriel Lucio** — [@gabrielaraujo-eng](https://github.com/gabrielaraujo-eng).
@@ -74,39 +73,6 @@ node --version
 ```
 
 Se o comando retornar uma versão menor que `v22`, atualize o Node antes de continuar.
-
-## Instalação para quem está começando
-
-### 1. Baixe o projeto
-
-Abra um terminal e execute:
-
-```bash
-git clone https://github.com/gabrielaraujo-eng/GotaVertice.git
-cd GotaVertice
-```
-
-Se você já recebeu a pasta do projeto, entre nela com `cd` e pule o primeiro comando.
-
-### 2. Instale a preparação do projeto
-
-O projeto não depende de bibliotecas externas para funcionar, mas este comando prepara o ambiente padrão do Node:
-
-```bash
-npm install
-```
-
-### 3. Inicie o servidor
-
-```bash
-npm run dev
-```
-
-Quando aparecer uma mensagem informando que o GotaVértice está disponível, abra no navegador:
-
-<http://localhost:4173>
-
-Mantenha o terminal aberto enquanto usa a aplicação. Para parar o servidor, pressione `Ctrl+C`.
 
 ## Primeiro acesso
 
@@ -239,17 +205,6 @@ Confirme se o terminal ainda está executando `npm run dev`, se você está usan
 ### Esqueci a senha
 
 Na tela de login, informe o e-mail e clique em **Esqueci minha senha**. O Firebase envia um link de redefinição para o endereço informado. Por segurança, a interface usa a mesma mensagem quando o e-mail não possui uma conta. Se o e-mail não chegar, confira a caixa de spam e confirme no Firebase Console se o provedor **Authentication → E-mail/senha** está ativado.
-
-## Execução com Docker
-
-A imagem usa Node 22 e inicia o mesmo servidor na porta 3000:
-
-```bash
-docker build -t gotavertice .
-docker run --rm -p 3000:3000 -v gotavertice-data:/app/data gotavertice
-```
-
-O volume é importante para manter o banco depois que o container for encerrado. Para uma publicação com várias instâncias, substitua o SQLite local por um banco gerenciado.
 
 ## Desenvolvimento e colaboração
 
