@@ -206,6 +206,17 @@ Confirme se o terminal ainda está executando `npm run dev`, se você está usan
 
 Na tela de login, informe o e-mail e clique em **Esqueci minha senha**. O Firebase envia um link de redefinição para o endereço informado. Por segurança, a interface usa a mesma mensagem quando o e-mail não possui uma conta. Se o e-mail não chegar, confira a caixa de spam e confirme no Firebase Console se o provedor **Authentication → E-mail/senha** está ativado.
 
+## Execução com Docker
+
+A imagem usa Node 22 e inicia o mesmo servidor na porta 3000:
+
+```bash
+docker build -t gotavertice .
+docker run --rm -p 3000:3000 -v gotavertice-data:/app/data gotavertice
+```
+
+O volume é importante para manter o banco depois que o container for encerrado. Para uma publicação com várias instâncias, substitua o SQLite local por um banco gerenciado.
+
 ## Desenvolvimento e colaboração
 
 A branch `main` contém a versão estável. Use uma branch curta para cada mudança, com nomes como `feature/cadastro-usuarios`, `fix/validacao-leituras` ou `docs/tutorial`. Faça commits semânticos, execute `npm test` e `npm run test:smoke` quando a alteração afetar o Hosting. Abra um Pull Request para `main` e mescle somente depois da revisão.
