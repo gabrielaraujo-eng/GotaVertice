@@ -8,6 +8,9 @@ Aplicação web para acompanhar o consumo de água de uma residência, identific
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/GotaVertice)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/GotaVertice)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/GotaVertice)
+![Link Checker](https://github.com/gabrielaraujo-eng/GotaVertice/actions/workflows/link-checker.yml/badge.svg)
+![Smoke Tests](https://github.com/gabrielaraujo-eng/GotaVertice/actions/workflows/smoke-test.yml/badge.svg)
+![Dashboard Browser Tests](https://github.com/gabrielaraujo-eng/GotaVertice/actions/workflows/dashboard-browser.yml/badge.svg)
 
 O projeto possui uma versão web publicada com Firebase Hosting e uma versão local full-stack com servidor Node.js, API e SQLite para desenvolvimento. Na versão web, o cadastro e o login usam Firebase Authentication, enquanto a residência e as leituras ficam no Cloud Firestore. O Firebase Hosting publica somente os arquivos estáticos de `public/`.
 
