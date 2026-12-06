@@ -1,6 +1,7 @@
 # GotaVértice
 
 Aplicação web para acompanhar o consumo de água de uma residência, identificar aumentos fora do padrão e tomar decisões para reduzir desperdícios.
+![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/GotaVertice)
 
 O projeto possui uma versão web publicada com Firebase Hosting e uma versão local full-stack com servidor Node.js, API e SQLite para desenvolvimento. Na versão web, o cadastro e o login usam Firebase Authentication, enquanto a residência e as leituras ficam no Cloud Firestore. O Firebase Hosting publica somente os arquivos estáticos de `public/`.
 
