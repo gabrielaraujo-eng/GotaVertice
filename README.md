@@ -8,7 +8,6 @@ Aplicação web para acompanhar o consumo de água de uma residência, identific
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/GotaVertice)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/GotaVertice)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/GotaVertice)
-![Link Checker](https://github.com/gabrielaraujo-eng/GotaVertice/actions/workflows/link-checker.yml/badge.svg)
 ![Smoke Tests](https://github.com/gabrielaraujo-eng/GotaVertice/actions/workflows/smoke-test.yml/badge.svg)
 ![Dashboard Browser Tests](https://github.com/gabrielaraujo-eng/GotaVertice/actions/workflows/dashboard-browser.yml/badge.svg)
 
